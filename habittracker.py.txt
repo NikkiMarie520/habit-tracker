@@ -1,0 +1,9 @@
+# Habit Tracker
+
+habit = input("What habit are you tracking today? ")
+completed = input("Did you complete it? (yes/no): ")
+
+if completed.lower() == "yes":
+    print(f"Great job! You completed your habit: {habit} 🎉")
+else:
+    print(f"That's okay. Tomorrow is another chance to work on: {habit}")
